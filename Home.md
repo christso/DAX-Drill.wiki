@@ -1,1 +1,11 @@
-This is an Excel XLL add-in for creating custom drill-through action via auto-generated DAX queries to a workbook connection to SQL Server Analysis Services 2016 (tabular mode).
+Welcome to the wiki homepage for DAX Drill, an Excel XLL add-in for creating custom drill-through action via auto-generated DAX queries to a workbook connection to SQL Server Analysis Services 2016 running in Tabular mode.
+
+This wiki will be a place to store instructions for end-users.
+
+### Why DAX Drill?
+
+BIDS Helper is an alternative to DAX Drill, however, it only supports up to Microsoft Analysis Services 2014, and not 2016 (as of June 2016). Also, you may want to define customizations within Excel rather than on the server.
+
+The customizations allow for greater flexibility, e.g. you can have column aliases, and display columns based on an expression.
+
+Microsoft will probably include such functionality in a future version of Excel or Analysis Services, however, this doesn't seem to be their high priority. This is why DAX Drill was created as an interim solution.
