@@ -2,7 +2,7 @@
 
 ###Install DAX Drill Add-in
 
-Download the [binaries on GitHub](https://github.com/DG2NTT/DAX-Drill/releases/download/v1.0.0/DAX.Drill.zip). 
+Download the [binaries on GitHub](https://github.com/DG2NTT/DAX-Drill/releases). 
 
 Extract the zip file.
 
