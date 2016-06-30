@@ -16,7 +16,7 @@ You will need a SSAS 2016 database for using the Dax Drill add-in.
 
 You can define what columns you want included in the drill-through action. The "name" node is the alias for the column, and the "expression" node is the DAX expression.
 
-<img src="./images/xmleditor.png" />
+![xmleditor](images/xmleditor.png")
 
 
 	<?xml version="1.0" encoding="utf-8" ?>
@@ -43,8 +43,8 @@ In the Excel workbook, select a cell on the OLAP pivot table.
 
 Select from the DAX Drill menu, "DrillThrough".
 
-<img src="./images/demo.png" />
+[demo](images/demo.png)
 
 A new sheet will be created with the result.
 
-<img src="./images/drillthroughresult.png" />
+[drillthroughresult](images/drillthroughresult.png)
