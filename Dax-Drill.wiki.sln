@@ -5,6 +5,7 @@ VisualStudioVersion = 14.0.25123.0
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{0807494A-6EBD-4F3F-8C78-1F5AE572433A}"
 	ProjectSection(SolutionItems) = preProject
+		Features.md = Features.md
 		Home.md = Home.md
 		Instructions.md = Instructions.md
 	EndProjectSection
