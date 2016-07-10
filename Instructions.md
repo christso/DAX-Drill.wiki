@@ -1,5 +1,3 @@
-##Instructions
-
 ###Install DAX Drill Add-in
 
 Download the [binaries on GitHub](https://github.com/DG2NTT/DAX-Drill/releases). 
