@@ -12,8 +12,8 @@ Microsoft will probably include such functionality in a future version of Excel 
 
 ### Wiki Map
 
-For user instructions see [Instructions](Instructions.md).
+For user instructions see [Instructions](Instructions).
 
-For a list of features implemented or what's included in the roadmap, see [Features](Features.md).
+For a list of features implemented or what's included in the roadmap, see [Features](Features).
 
-For the preferred deployment method, see [Deployment](Deployment.md).
+For the preferred deployment method, see [Deployment](Deployment).
