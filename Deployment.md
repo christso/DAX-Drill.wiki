@@ -1,5 +1,3 @@
-##Deployment
-
 You can deploy DAX Drill to end-users without requiring them to install anything. They just need to enable macros either through their default settings or when opening the workbook. To make that possible, you can 
 
 1. extract the DAX Drill binaries to a fileserver that is accessible to end-users
