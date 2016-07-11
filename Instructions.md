@@ -119,10 +119,9 @@ If you use DAX Drill, it will generate the DAX query below:
     )
 
 
-Although DAX Drill supports multiple pivot filter item selections (for page fields only), you want to avoid doing this because it will slow down the drill-through action signficantly.
-You should ensure that "Select Multiple Items" is unchecked where possible, even if you have "All" items selected.
+Although DAX Drill supports multiple pivot filter item selections, you want to avoid doing this because it will slow down the drill-through action.
 
-If you need to apply multiple selections for row or column field items, you should drag them to your page area. There are no plans to implement multiple selections for non-page field items.
+You should ensure that "Select Multiple Items" is unchecked where possible, even if you have "All" items selected.
 
 ###DAX Query Generation
 
